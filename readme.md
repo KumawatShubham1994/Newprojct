@@ -43,6 +43,5 @@ This dashboard provides actionable insights into:
 ---
 
 ## 📬 Contact
-
-For questions or feedback, please open an issue or contact the maintainer.
-
+# Gmail - [kumawatskshubham1994@gmail.com]
+# Mob - [9166440505]
